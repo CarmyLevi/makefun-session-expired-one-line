@@ -12,11 +12,13 @@ characters, exactly one line, no padding — and writes it to
 
 ## The craft
 
-The notice is kept verbatim up front so the rewrite is unmistakable,
-then three losses cascade in parallel — the unsaved work, the forgotten
-password, the reset code — and the pattern breaks on the final word,
-where the code expires mid-sentence. Every character either sets up
-the next loss or times the punchline; nothing explains the joke.
+The notice opens with the familiar expired-session wording, reassures
+the reader that the password still works, then lands the punchline on
+its final words: it is the last four hours of the reader's life that
+timed out. The setup never telegraphs the turn — the reassurance is
+the misdirection — and the sting is recognition for anyone who has
+just lost work to a login screen. Every character either sets up the
+turn or times the punchline; nothing explains the joke.
 
 ## Run
 
