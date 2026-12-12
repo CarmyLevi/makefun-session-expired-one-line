@@ -12,13 +12,15 @@ characters, exactly one line, no padding — and writes it to
 
 ## The craft
 
-The notice opens with the familiar expired-session wording, reassures
-the reader that the password still works, then lands the punchline on
-its final words: it is the last four hours of the reader's life that
-timed out. The setup never telegraphs the turn — the reassurance is
-the misdirection — and the sting is recognition for anyone who has
-just lost work to a login screen. Every character either sets up the
-turn or times the punchline; nothing explains the joke.
+The line runs in three beats, one sentence each. It opens with the
+exact familiar notice — session expired, please log in again — so
+recognition is instant. Then the corporate reassurance turns on
+itself: "for your security" confesses that the system deleted the
+unsaved work only its owner could see, protecting private work by
+destroying it. The punchline is isolated as a final three-word
+sentence in the same deadpan voice: the deadline, the one thing the
+reader wanted to expire, survived. Every character either sets up a
+turn or times the last words; nothing explains the joke.
 
 ## Run
 

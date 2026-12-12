@@ -1,20 +1,25 @@
 #!/usr/bin/env python3
 """Write the one-line expired-session notice to entry.txt.
 
-The notice opens with the familiar expired-session wording, reassures
-the reader that the password still works, then lands the punchline on
-its final words: it is the last four hours of the reader's life that
-timed out. Setup never telegraphs the turn; the sting is recognition.
+Three beats, each one sentence. First the exact familiar notice —
+session expired, log in again — so recognition is instant. Then the
+corporate reassurance turns: "for your security" confesses that the
+system deleted the unsaved work only its owner could see, protecting
+private work by destroying it. The final sentence is three deadpan
+words: the deadline, the one thing the reader wanted to expire,
+survived. No beat explains the joke; the last words carry it.
 """
 
 import os
 from pathlib import Path
 
-# The joke is a reassurance that turns on its final words: the password
-# still works — it is the last four hours of the reader's life that timed out.
+# Beat one is the real notice, beat two is the security irony in the
+# system's own voice ("we deleted"), beat three is the punchline
+# isolated as its own sentence so nothing dilutes the final words:
+# "Your deadline survived."
 LINE = (
-    "Your session expired — please log in again. Your password still "
-    "works; it's the last four hours of your life that timed out."
+    "Your session expired — please log in again. For your security, we "
+    "deleted the unsaved work only you could see. Your deadline survived."
 )
 
 
