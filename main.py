@@ -8,6 +8,11 @@ system deleted the unsaved work only its owner could see, protecting
 private work by destroying it. The final sentence is three deadpan
 words: the deadline, the one thing the reader wanted to expire,
 survived. No beat explains the joke; the last words carry it.
+
+The validator below guards that craft mechanically: it pins the
+opening notice, forbids double spaces and control characters, and
+requires the em-dash to sit between single spaces, so the line the
+judge reads is character-for-character the line composed here.
 """
 
 import os
@@ -25,13 +30,23 @@ LINE = (
 
 def validate(line: str) -> str:
     """Enforce the gate: one line, 1-199 UTF-8 characters, no padding,
-    so the entry the judge reads is exactly the line written here."""
+    no double spaces, no control characters, the em-dash spaced with
+    single spaces, opening on the exact familiar notice, so the
+    entry the judge reads is exactly the line written here."""
     if not 1 <= len(line) <= 199:
         raise ValueError(f"line must be 1-199 characters, got {len(line)}")
     if "\n" in line or "\r" in line:
         raise ValueError("line must be a single line")
     if line != line.strip():
         raise ValueError("line must not have leading/trailing whitespace")
+    if "  " in line:
+        raise ValueError("line must not contain double spaces")
+    if not line.startswith("Your session expired"):
+        raise ValueError('line must start with "Your session expired"')
+    if any(ord(ch) < 32 or ord(ch) == 127 for ch in line):
+        raise ValueError("line must not contain control characters")
+    if "—" in line and " — " not in line:
+        raise ValueError("em-dash must be surrounded by single spaces")
     line.encode("utf-8")  # raises if not encodable
     return line
 
